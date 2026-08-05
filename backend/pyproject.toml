@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gradio>=6.21.0",
+    "modal>=1.5.3",
+]
+
+[dependency-groups]
+dev = [
+    "diffusers>=0.39.0",
+    "torch>=2.13.0",
+]
